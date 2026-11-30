@@ -9,6 +9,7 @@ list = [
     { name = "cybersecurity@lemmy.world", weight = 0 },
     { name = "futurology@lemmy.world", weight = 0 },
     { name = "todayilearned@lemmy.world", weight = 0 },
+    { name = "casualuk@feddit.uk", weight = 0 },
     { name = "games@lemmy.world", weight = 0 },
     { name = "nottheonion@lemmy.world", weight = 0 },
     { name = "selfhosted@lemmy.world", weight = 0 },
